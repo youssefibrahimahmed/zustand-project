@@ -97,8 +97,8 @@ export const HeroPage = () => {
                                                 <p className='  text-xs tracking-widest text-gray-400 mt-3'>{item.category}</p>
                                                 <p className=' font-semibold text-md font-serif my-2 z-10 transition duration-500'>{item.name}</p>
                                                 <div className='flex gap-3 items-center'>
-                                                    <p className='text-sm  font-serif text-[#F5C75E]' >${item.price}</p>
-                                                    <p className='text-xs line-through text-gray-400'>{item.oldPrice ? `$${item.oldPrice}` : ''}</p>
+                                                    <p className='text-sm  font-serif text-[#F5C75E]' >${item.price.toFixed(2)}</p>
+                                                    <p className='text-xs line-through text-gray-400'>{item.oldPrice ? `$${item.oldPrice.toFixed(2)}` : ''}</p>
                                                 </div>
                                             </div>
                                             <div className=' inset-0 absolute bg-gradient-to-t  from-black/70 via-black/30 to-transparent z-1 rounded-xl'></div>
@@ -113,8 +113,8 @@ export const HeroPage = () => {
                                         <p className='text-xs text-gray-400 mt-3'>{item.category}</p>
                                         <p className=' font-semibold text-md z-10 group-hover:underline transition duration-500'>{item.name}</p>
                                         <div className='flex gap-3 items-center'>
-                                            <p className='text-sm font-semibold' >${item.price}</p>
-                                            <p className='text-xs line-through text-gray-500'>{item.oldPrice ? `$${item.oldPrice}` : ''}</p>
+                                            <p className='text-sm font-semibold' >${item.price.toFixed(2)}</p>
+                                            <p className='text-xs line-through text-gray-500'>{item.oldPrice ? `$${item.oldPrice.toFixed(2)}` : ''}</p>
                                         </div>
                                     </>
                                 }
