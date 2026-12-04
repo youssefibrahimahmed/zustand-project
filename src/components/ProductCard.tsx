@@ -7,7 +7,7 @@ mode:string;
 }
 
 const ProductCard = ({ product, mode }: ProductCardProps) => {
-    const { id, img, name, price, oldPrice, category, path } = product;
+    const { id, img, name, price, oldPrice, category } = product;
     return (
         <>
             <NavLink
