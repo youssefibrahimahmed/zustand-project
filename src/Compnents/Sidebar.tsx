@@ -48,10 +48,12 @@ export default function Sidebar() {
         if (code === 'Ebrahim') {
             setDiscountCode(code);
             enqueueSnackbar('Discount code applied! You get 50% off.', { variant: 'success' });
+            setInputValue('');
         }
-        else if (discountCode !== '') {
+        else  {
             setDiscountCode('');
             enqueueSnackbar('Invalid discount code. Please try again.', { variant: 'error' });
+
         }
     }
 
