@@ -82,7 +82,7 @@ const CategoryPage = ({ collection }: CategoryPageProps) => {
 
                 </div>
                 <Grid className='ml-3 md:ml-30' container spacing={2}>
-                    {sortedData.map((item, index) => (
+                    {sortedData.map((item) => (
                         <Grid
                             key={item.id}
                             size={{ xs: 12, sm: 6, md: 3 }}
