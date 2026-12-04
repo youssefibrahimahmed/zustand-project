@@ -4,13 +4,13 @@ import { Divider, useColorScheme } from '@mui/material'
 import { NavLink } from 'react-router-dom'
 
 const Footer = () => {
-  const { mode} = useColorScheme();
+  const { mode } = useColorScheme();
   if (!mode) return null;
   const isDark = mode === "dark"
   return (
     <>
       <div className={` ${isDark ? 'bg-[#100E0C]' : 'bg-[#eee]'}
-         border-t mx-auto border-t-gray-300   pb-3 pt-10 w-full `}>
+         border-t mx-auto border-t-gray-300   pb-3 pt-10 w-full px-5`}>
 
         <div className='flex flex-col gap-5 md:flex-row justify-around'>
           <div className=' w-full  md:w-[23%] '>
