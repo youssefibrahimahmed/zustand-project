@@ -41,8 +41,9 @@ export default function Sidebar() {
 
     const { enqueueSnackbar } = useSnackbar();
 
+    const checkOut = useCartStore((state) => state.clearCart)
     const handleDiscountCode = () => {
-const code= inputValue.trim();
+        const code = inputValue.trim();
 
         if (code === 'Ebrahim') {
             setDiscountCode(code);
@@ -54,6 +55,12 @@ const code= inputValue.trim();
         }
     }
 
+    const handleCheckout = () => {
+        if (cartItems.length !== 0) {
+            checkOut();
+            enqueueSnackbar('Checkout successful! Thank you for your purchase.', { variant: 'success' });
+        }
+    }
     const toggleDrawer =
         (anchor: Anchor, open: boolean) =>
             (event: React.KeyboardEvent | React.MouseEvent) => {
@@ -153,7 +160,7 @@ const code= inputValue.trim();
                                     value={inputValue}
                                     size='small' id="outlined-basic" label="Discount code " variant="outlined" />
                                 <Button
-                                onClick={handleDiscountCode}
+                                    onClick={handleDiscountCode}
                                     size='small' variant="contained" color="primary" className='!h-10 !w-20 !mt-2'>Apply</Button>
 
                             </Box>
@@ -166,7 +173,9 @@ const code= inputValue.trim();
                                 <p className='font-semibold'>Total</p>
                                 <p className='font-semibold'>${discountCode === 'Ebrahim' ? totalPrice * 0.5 : totalPrice.toFixed(2)}</p>
                             </div>
-                            <Button variant="contained" color="primary" className='!h-10 !w-[95%] !mb-1 !mx-auto !mt-2'>Checkout</Button>
+                            <Button
+                                onClick={handleCheckout}
+                                variant="contained" color="primary" className='!h-10 !w-[95%] !mb-1 !mx-auto !mt-2'>Checkout</Button>
                             <p className='text-center text-gray-500 text-xs mb-5'>Secure checkout hosted by Shopify</p>
                         </div>
                     ) : (

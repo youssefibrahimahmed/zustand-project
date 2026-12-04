@@ -10,7 +10,7 @@ const Footer = () => {
   return (
     <>
       <div className={` ${isDark ? 'bg-[#100E0C]' : 'bg-[#eee]'}
-         border-t mx-auto border-t-gray-300   pb-3 pt-10 w-full px-5`}>
+         border-t mx-auto border-t-gray-300   pb-3 pt-10 w-full px-7`}>
 
         <div className='flex flex-col gap-5 md:flex-row justify-around'>
           <div className=' w-full  md:w-[23%] '>
