@@ -78,7 +78,7 @@ export const HeroPage = () => {
                     <NavLink to='shopall' className='flex items-center text-gray-500 text-sm font-semibold pr-8 duration-300 transition hover:text-black '>veiw all <ArrowRight size={15} /></NavLink>
                 </div>
                 <Grid sx={{ alignItems: 'center', justifyContent: 'center' }} container spacing={4}>
-                    {productsList.map((item, index) => (
+                    {productsList.map((item) => (
                         <Grid
                             key={item.id}
                         // size={{ xs: 7, sm: 6, md: 4, lg: 3 }}
